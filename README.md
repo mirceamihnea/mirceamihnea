@@ -6,7 +6,7 @@ I work across the whole stack of a product — Spring Boot APIs one day, ESP32 f
 
 ---
 
-## 🚧 What I'm building
+What I'm building
 
 | Project | What it is | Tech |
 |---|---|---|
@@ -20,7 +20,7 @@ I work across the whole stack of a product — Spring Boot APIs one day, ESP32 f
 
 ---
 
-## 💼 Where I've worked
+Where I've worked
 
 - **Alstom Transport** — Railway signaling: interlocking (IXL), ETCS/RBC, TMS, GSM-R, and V&V. Where the interlocking simulator above came from.
 - **E-Novation Consulting** — Automotive systems engineering. Node.js/MongoDB backend and an Android tablet front-end, plus wiring the control panels they ran on.
@@ -28,7 +28,7 @@ I work across the whole stack of a product — Spring Boot APIs one day, ESP32 f
 
 ---
 
-## 🛠️ Tech I reach for
+Tech I reach for
 
 **Languages** — Java · C++ · C# · JavaScript · SQL
 **Backend & Web** — Spring Boot · REST APIs · Node.js · HTML/CSS
@@ -38,7 +38,7 @@ I work across the whole stack of a product — Spring Boot APIs one day, ESP32 f
 
 ---
 
-## 📫 Reach me
+Reach me
 
 Currently open to **part-time work** — on-site or hybrid in Brașov, fully remote elsewhere.
 
