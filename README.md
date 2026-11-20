@@ -40,6 +40,6 @@ Tech I reach for
 
 Reach me
 
-Currently open to **part-time work** — on-site or hybrid in Brașov, fully remote elsewhere.
+Currently open to work — on-site or hybrid in Brașov, fully remote elsewhere.
 
 [morarmircea9@gmail.com](mailto:morarmircea9@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mircea-morar/)
