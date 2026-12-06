@@ -15,6 +15,7 @@ What I'm building
 | **[logix3d_ro](https://github.com/mirceamihnea/logix3d_ro)** | REST backend for a 3D-printed products shop — catalog, cart and order management. | Spring Boot · JPA · MySQL |
 | **[4-DOF Robotic Arm](https://github.com/mirceamihnea/robotic-arm-4dof)** | Desktop robotic arm: ESP32 driving five servos through a PCA9685 PWM controller. | ESP32 · C/C++ · PCA9685 |
 | **[Electric Monitor Stand](https://github.com/mirceamihnea/electric-monitor-stand)** | Motorized height-adjustable monitor stand — NEMA17 stepper turning an M6 rod, 3D-printed PETG parts designed in Fusion 360. | ESP32 · C/C++ · Fusion 360 |
+| **[Automatic Pill Dispenser](https://github.com/mirceamihnea/Dozator-automat-de-pastile-cu-carusel-)** | Pill dispenser: a servo turns a 3-compartment carousel and releases a dose at the set interval, a buzzer announces it, and an ultrasonic sensor confirms it was taken (otherwise it is logged as missed). DS3231 clock, taken/missed counters kept in EEPROM, TM1637 display, and a 3D-printed enclosure designed in Fusion. | ATmega328P · C (register-level) · DS3231 · Fusion |
 | **[Memory Architect](https://github.com/mirceamihnea/memory-architect)** | First-person 3D puzzle / escape-room game with a backend for accounts and progress. | Unity · C# · Node.js |
 | **[Employee Payroll System](https://github.com/mirceamihnea/sistem-salarii-angajati)** | Payroll calculator built around class inheritance — gross/net pay, meal vouchers, overtime bonus. | C++ |
 
